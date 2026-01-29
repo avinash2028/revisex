@@ -1,0 +1,8 @@
+{
+  "name": "ReviseX",
+  "description": "A comprehensive, AI-powered revision tool for Grade 6-8 students and teachers. Features grammar correction, text explanation, quiz generation, and writing improvement.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}

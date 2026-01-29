@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en" class="antialiased">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ReviseX – Professional Language Lab</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Merriweather:ital,wght@0,300;0,400;0,700;1,400&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            fontFamily: {
+              sans: ['Inter', 'system-ui', 'sans-serif'],
+              serif: ['Merriweather', 'serif'],
+              dyslexic: ['Arial', 'Verdana', 'sans-serif'],
+            },
+            colors: {
+              brand: {
+                50: '#f8fafc',
+                100: '#f1f5f9',
+                200: '#e2e8f0',
+                500: '#6366f1',
+                600: '#4f46e5',
+                700: '#4338ca',
+                900: '#1e1b4b',
+              },
+            },
+            animation: {
+              'fade-in': 'fadeIn 0.2s ease-out forwards',
+              'slide-up': 'slideUp 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards',
+              'melt-open': 'meltOpen 0.3s cubic-bezier(0.4, 0, 0.2, 1) forwards',
+            },
+            keyframes: {
+              fadeIn: { '0%': { opacity: '0' }, '100%': { opacity: '1' } },
+              slideUp: { '0%': { transform: 'translateY(12px)', opacity: '0' }, '100%': { transform: 'translateY(0)', opacity: '1' } },
+              meltOpen: { '0%': { opacity: '0', transform: 'scale(0.98) translateY(4px)' }, '100%': { opacity: '1', transform: 'scale(1) translateY(0)' } },
+            }
+          },
+        },
+      }
+    </script>
+    <style>
+      ::-webkit-scrollbar { width: 4px; height: 4px; }
+      ::-webkit-scrollbar-thumb { background: rgba(148, 163, 184, 0.2); border-radius: 10px; }
+
+      html, body {
+        height: 100%;
+        margin: 0;
+        padding: 0;
+        background-color: #ffffff;
+        color: #0f172a;
+        -webkit-font-smoothing: antialiased;
+        overflow: hidden;
+        font-size: 13px; /* Global Reduction */
+      }
+
+      .dark body { background-color: #020617; color: #f1f5f9; }
+
+      /* Dyslexia Mode Logic */
+      .dyslexia-mode * {
+        font-family: 'Arial', sans-serif !important;
+        letter-spacing: 0.05em !important;
+        line-height: 1.8 !important;
+        word-spacing: 0.1em !important;
+      }
+
+      .prose-projector {
+        font-family: 'Inter', sans-serif;
+        line-height: 1.6;
+        font-size: 0.95rem;
+        color: #334155;
+      }
+      
+      .dark .prose-projector { color: #cbd5e1; }
+
+      .prose-projector h1, .prose-projector h2, .prose-projector h3 {
+        font-weight: 800;
+        letter-spacing: -0.01em;
+        line-height: 1.2;
+        margin-top: 1.2rem;
+        margin-bottom: 0.6rem;
+      }
+
+      .bubble-user { border-radius: 16px 16px 4px 16px; }
+      .bubble-buddy { border-radius: 16px 16px 16px 4px; }
+      
+      .slide-content h2 { font-size: clamp(1.4rem, 3.5vw, 2.2rem); }
+      .slide-content p, .slide-content li { font-size: clamp(0.85rem, 1.8vw, 1.1rem); }
+    </style>
+
+<link rel="stylesheet" href="/index.css">
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://esm.sh/react@^19.2.3/",
+    "react": "https://esm.sh/react@^19.2.3",
+    "lucide-react": "https://esm.sh/lucide-react@^0.563.0",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "@google/genai": "https://esm.sh/@google/genai@^1.38.0",
+    "react-markdown": "https://esm.sh/react-markdown@^10.1.0"
+  }
+}
+</script>
+  <script type="module" crossorigin src="/revisex/assets/index-BPE5JTfP.js"></script>
+</head>
+  <body>
+    <div id="root" class="h-full"></div>
+</body>
+</html>
